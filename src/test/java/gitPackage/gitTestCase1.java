@@ -10,7 +10,7 @@ public class gitTestCase1 {
 	/* 
 	GitHub Flow:
 	by the LEAD:
-	1. Create a Project/TestCase
+	1. Create a Project/TestCase and Connect to Git
 	2. Add to Index
 	3. Commit to Local Git
 	4. Push (to GitHub)
