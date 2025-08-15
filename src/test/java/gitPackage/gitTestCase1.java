@@ -5,6 +5,8 @@ public class gitTestCase1 {
 	public static void main(String[] args) {
 
 		System.out.println("This is a GitHub Test Case.");
+		System.out.println("New code added by Tester.");
+		
 	}
 
 	/* 
